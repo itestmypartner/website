@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Test de Fidélité</title>
+        <link rel="stylesheet" href="styles.css">
+        <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+        <script defer src="app.js"></script>
+    </head>
+    <body>
+        <a href="#main" class="skip-link">Aller au contenu principal</a>
+        <main id="main" class="container" role="main">
+            <div class="logo">
+                <h1>💕 Test de Fidélité</h1>
+                <p>Découvrez votre niveau de fidélité</p>
+            </div>
+
+            <div class="progress-bar" role="progressbar" aria-label="Progression du formulaire" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+
+            <!-- Section Conditions d'utilisation -->
+            <div class="form-section active" id="termsSection">
+                <h2 style="margin-bottom: 20px; color: #333;">Bienvenue au Test de Fidélité</h2>
+                <p style="color: #666; margin-bottom: 20px; font-size: 15px;">Avant de commencer, veuillez prendre connaissance de nos conditions d'utilisation.</p>
+                
+                <div class="terms-box">
+                    <h3>📋 CONDITIONS D'UTILISATION</h3>
+                    
+                    <h4>1. Acceptation des Conditions</h4>
+                    <p>En utilisant ce test de fidélité, vous acceptez les présentes conditions d'utilisation dans leur intégralité. Si vous n'acceptez pas ces conditions, veuillez ne pas utiliser ce service.</p>
+                    
+                    <h4>2. Nature du Test</h4>
+                    <p>Ce test de fidélité est proposé à titre informatif et récréatif uniquement. Les résultats ne constituent en aucun cas :</p>
+                    <ul>
+                        <li>Un diagnostic psychologique ou médical</li>
+                        <li>Un conseil professionnel ou thérapeutique</li>
+                        <li>Une preuve juridique ou légale</li>
+                        <li>Une garantie de la fidélité d'une personne</li>
+                    </ul>
+                    
+                    <h4>3. Collecte et Utilisation des Données</h4>
+                    <p><strong>Données collectées :</strong> Nom, email, téléphone, âge, sexe, nom du partenaire, réponses aux questions et commentaires.</p>
+                    <p><strong>Utilisation :</strong> Vos données personnelles sont collectées uniquement pour l'analyse du test et sont transmises par email au créateur (Haniel Djéblé). Elles ne seront pas vendues, louées ou partagées avec des tiers.</p>
+                    <p><strong>Conservation :</strong> Vos données sont conservées pour une durée indéterminée mais peuvent être supprimées sur simple demande.</p>
+                    
+                    <h4>4. Droits sur les Données Personnelles</h4>
+                    <p>Conformément aux réglementations sur la protection des données, vous disposez des droits suivants :</p>
+                    <ul>
+                        <li>Droit d'accès à vos données</li>
+                        <li>Droit de rectification de vos données</li>
+                        <li>Droit de suppression de vos données</li>
+                        <li>Droit d'opposition au traitement</li>
+                    </ul>
+                    <p>Pour exercer ces droits, contactez : <strong>hanieljean42@gmail.com</strong></p>
+                    
+                    <h4>5. Consentement</h4>
+                    <p>En cochant la case ci-dessous et en utilisant ce test, vous consentez explicitement à :</p>
+                    <ul>
+                        <li>La collecte de vos données personnelles</li>
+                        <li>Le traitement de vos données aux fins décrites</li>
+                        <li>L'envoi de vos informations par email</li>
+                    </ul>
+                    
+                    <h4>6. Limite de Responsabilité</h4>
+                    <p>Le créateur (Haniel Djéblé) décline toute responsabilité concernant :</p>
+                    <ul>
+                        <li>L'interprétation ou l'utilisation des résultats du test</li>
+                        <li>Les décisions prises sur la base des résultats</li>
+                        <li>Les conséquences relationnelles découlant du test</li>
+                        <li>L'exactitude ou la fiabilité des résultats</li>
+                    </ul>
+                    
+                    <h4>7. Sécurité des Données</h4>
+                    <p>Bien que nous nous efforcions de protéger vos données, aucun système de transmission sur Internet n'est totalement sécurisé. Vous reconnaissez utiliser ce service à vos propres risques.</p>
+                    
+                    <h4>8. Utilisation Responsable</h4>
+                    <p>Vous vous engagez à :</p>
+                    <ul>
+                        <li>Fournir des informations exactes et véridiques</li>
+                        <li>Ne pas utiliser ce test à des fins illégales ou malveillantes</li>
+                        <li>Respecter la vie privée de votre partenaire</li>
+                        <li>Ne pas harceler ou intimider quiconque avec les résultats</li>
+                    </ul>
+                    
+                    <h4>9. Modifications</h4>
+                    <p>Ces conditions peuvent être modifiées à tout moment sans préavis. L'utilisation continue du service après modification constitue votre acceptation des nouvelles conditions.</p>
+                    
+                    <h4>10. Contact</h4>
+                    <p>Pour toute question concernant ces conditions ou vos données personnelles, contactez :</p>
+                    <p><strong>Haniel Djéblé</strong><br>Email : hanieljean42@gmail.com</p>
+                    
+                    <hr style="margin: 20px 0; border: none; border-top: 1px solid #ddd;">
+                    
+                    <h3>📖 GUIDE D'UTILISATION</h3>
+                    
+                    <h4>Comment utiliser ce test ?</h4>
+                    <ol>
+                        <li><strong>Acceptez les conditions :</strong> Cochez la case ci-dessous pour accepter les conditions d'utilisation</li>
+                        <li><strong>Inscription :</strong> Remplissez vos informations personnelles (nom, email, téléphone, âge, sexe et nom de votre partenaire)</li>
+                        <li><strong>Répondez au questionnaire :</strong> 5 questions vous seront posées sur votre fidélité et vos habitudes relationnelles</li>
+                        <li><strong>Ajoutez des commentaires :</strong> (Optionnel) Partagez vos pensées ou précisions</li>
+                        <li><strong>Recevez vos résultats :</strong> Un score de fidélité en pourcentage vous sera attribué avec une analyse détaillée</li>
+                    </ol>
+                    
+                    <h4>Interprétation des Résultats</h4>
+                    <ul>
+                        <li><strong>90-100% :</strong> Fidélité Exemplaire - Engagement très fort</li>
+                        <li><strong>75-89% :</strong> Très Fidèle - Bon niveau d'engagement</li>
+                        <li><strong>60-74% :</strong> Fidélité Modérée - Engagement raisonnable</li>
+                        <li><strong>40-59% :</strong> Fidélité Fragile - Attention requise</li>
+                        <li><strong>0-39% :</strong> Difficultés importantes - Réflexion nécessaire</li>
+                    </ul>
+                    
+                    <h4>Conseils Importants</h4>
+                    <ul>
+                        <li>Soyez honnête dans vos réponses pour obtenir un résultat pertinent</li>
+                        <li>Ce test ne remplace pas une thérapie de couple professionnelle</li>
+                        <li>Utilisez les résultats comme point de départ pour une discussion, pas comme une vérité absolue</li>
+                        <li>Respectez votre partenaire et sa vie privée</li>
+                    </ul>
+                    
+                    <h4>Confidentialité</h4>
+                    <p>Vos réponses sont confidentielles et seront uniquement consultées par le créateur du test (Haniel Djéblé) pour analyse et amélioration du service.</p>
+                </div>
+                
+                <div class="checkbox-group">
+                    <input type="checkbox" id="acceptTerms" required>
+                    <label for="acceptTerms">
+                        J'accepte les conditions d'utilisation et je consens au traitement de mes données personnelles
+                    </label>
+                </div>
+                
+                <button type="button" class="btn" id="continueBtn" onclick="proceedToRegistration()" disabled>
+                    Commencer le test
+                </button>
+            </div>
+
+            <!-- Section Inscription -->
+            <div class="form-section" id="inscriptionSection">
+                <h2 style="margin-bottom: 20px; color: #333;">Inscription</h2>
+                <form id="inscriptionForm">
+                    <div class="form-group">
+                        <label for="nom">Votre nom complet *</label>
+                        <input type="text" id="nom" required placeholder="Votre nom complet">
+                    </div>
+                    <div class="form-group">
+                        <label for="partenaire">Nom de votre partenaire *</label>
+                        <input type="text" id="partenaire" required placeholder="Nom de votre partenaire">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email (facultatif)</label>
+                        <input type="email" id="email" placeholder="votre@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="telephone">Téléphone (facultatif)</label>
+                        <input type="tel" id="telephone" placeholder="+225 XX XX XX XX XX">
+                    </div>
+                    <div class="form-group">
+                        <label for="age">Âge (facultatif)</label>
+                        <input type="number" id="age" min="18" max="100" placeholder="18">
+                    </div>
+                    <div class="form-group">
+                        <label for="sexe">Sexe (facultatif)</label>
+                        <select id="sexe">
+                            <option value="">Sélectionnez...</option>
+                            <option value="Homme">Homme</option>
+                            <option value="Femme">Femme</option>
+                            <option value="Autre">Autre</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn">Commencer le Test</button>
+                </form>
+            </div>
+
+            <!-- Section Test -->
+            <div class="form-section" id="testSection">
+                <h2 style="margin-bottom: 20px; color: #333;">Questionnaire</h2>
+                <form id="testForm">
+                    <div class="question">
+                        <fieldset>
+                            <legend>1. Êtes-vous actuellement en couple ?</legend>
+                            <div class="radio-group">
+                                <label class="radio-option">
+                                    <input type="radio" name="q1" value="Oui, en relation sérieuse" data-points="25" required>
+                                    <span>Oui, en relation sérieuse</span>
+                                </label>
+                                <label class="radio-option">
+                                    <input type="radio" name="q1" value="Oui, relation occasionnelle" data-points="15">
+                                    <span>Oui, relation occasionnelle</span>
+                                </label>
+                                <label class="radio-option">
+                                    <input type="radio" name="q1" value="Non, célibataire" data-points="5">
+                                    <span>Non, célibataire</span>
+                                </label>
+                                <label class="radio-option">
+                                    <input type="radio" name="q1" value="C'est compliqué" data-points="10">
+                                    <span>C'est compliqué</span>
+                                </label>
+                            </div>
+                        </fieldset>
+                    </div>
+
+                    <div class="question">
+                        <fieldset>
+                            <legend>2. Avez-vous déjà été infidèle ?</legend>
+                            <div class="radio-group">
+                                <label class="radio-option">
+                                    <input type="radio" name="q2" value="Jamais" data-points="25" required>
+                                    <span>Jamais</span>
+                                </label>
+                                <label class="radio-option">
+                                    <input type="radio" name="q2" value="Une fois" data-points="10">
+                                    <span>Une fois</span>
+                                </label>
+                                <label class="radio-option">
+                                    <input type="radio" name="q2" value="Plusieurs fois" data-points="0">
+                                    <span>Plusieurs fois</span>
+                                </label>
+                                <label class="radio-option">
+                                    <input type="radio" name="q2" value="Préfère ne pas répondre" data-points="5">
+                                    <span>Préfère ne pas répondre</span>
+                                </label>
+                            </div>
+                        </fieldset>
+                    </div>
+
+                    <div class="question">
+                        <fieldset>
+                            <legend>3. Comment réagiriez-vous à une tentative de séduction ?</legend>
+                            <div class="radio-group">
+                                <label class="radio-option">
+                                    <input type="radio" name="q3" value="Je refuse poliment" data-points="20" required>
+                                    <span>Je refuse poliment</span>
+                                </label>
+                                <label class="radio-option">
+                                    <input type="radio" name="q3" value="J'apprécie le compliment mais je reste fidèle" data-points="15">
+                                    <span>J'apprécie le compliment mais je reste fidèle</span>
+                                </label>
+                                <label class="radio-option">
+                                    <input type="radio" name="q3" value="Ça dépend de la personne" data-points="5">
+                                    <span>Ça dépend de la personne</span>
+                                </label>
+                                <label class="radio-option">
+                                    <input type="radio" name="q3" value="Je serais tenté(e)" data-points="0">
+                                    <span>Je serais tenté(e)</span>
+                                </label>
+                            </div>
+                        </fieldset>
+                    </div>
+
+                    <div class="question">
+                        <fieldset>
+                            <legend>4. La fidélité est-elle importante pour vous ?</legend>
+                            <div class="radio-group">
+                                <label class="radio-option">
+                                    <input type="radio" name="q4" value="Absolument essentielle" data-points="20" required>
+                                    <span>Absolument essentielle</span>
+                                </label>
+                                <label class="radio-option">
+                                    <input type="radio" name="q4" value="Importante mais pas primordiale" data-points="15">
+                                    <span>Importante mais pas primordiale</span>
+                                </label>
+                                <label class="radio-option">
+                                    <input type="radio" name="q4" value="Pas vraiment" data-points="5">
+                                    <span>Pas vraiment</span>
+                                </label>
+                                <label class="radio-option">
+                                    <input type="radio" name="q4" value="Je n'y crois pas" data-points="0">
+                                    <span>Je n'y crois pas</span>
+                                </label>
+                            </div>
+                        </fieldset>
+                    </div>
+
+                    <div class="question">
+                        <fieldset>
+                            <legend>5. Utilisez-vous des applications de rencontre ?</legend>
+                            <div class="radio-group">
+                                <label class="radio-option">
+                                    <input type="radio" name="q5" value="Non, jamais" data-points="10" required>
+                                    <span>Non, jamais</span>
+                                </label>
+                                <label class="radio-option">
+                                    <input type="radio" name="q5" value="J'en avais mais je les ai supprimées" data-points="7">
+                                    <span>J'en avais mais je les ai supprimées</span>
+                                </label>
+                                <label class="radio-option">
+                                    <input type="radio" name="q5" value="Oui, mais juste pour regarder" data-points="3">
+                                    <span>Oui, mais juste pour regarder</span>
+                                </label>
+                                <label class="radio-option">
+                                    <input type="radio" name="q5" value="Oui, activement" data-points="0">
+                                    <span>Oui, activement</span>
+                                </label>
+                            </div>
+                        </fieldset>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Commentaires additionnels (optionnel)</label>
+                        <textarea id="commentaires" placeholder="Partagez vos pensées..."></textarea>
+                    </div>
+
+                    <div class="btn-group">
+                        <button type="button" class="btn btn-secondary" onclick="retourInscription()">Retour</button>
+                        <button type="submit" class="btn btn-primary">Soumettre</button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Section Chargement -->
+            <div class="form-section" id="loadingSection" aria-live="polite">
+                <div class="loading" role="status" aria-label="Analyse en cours">
+                    <div class="spinner"></div>
+                    <p style="color: #666; font-size: 16px;">Analyse de vos réponses en cours...</p>
+                </div>
+            </div>
+
+            <!-- Section Résultats -->
+            <div class="form-section" id="resultSection" role="region" aria-labelledby="resultTitle">
+                <div class="result-card">
+                    <div class="result-icon" id="resultIcon">💕</div>
+                    <div class="result-percentage" id="resultPercentage">0%</div>
+                    <h2 class="result-title" id="resultTitle" tabindex="-1">Votre Score de Fidélité</h2>
+                    <p class="result-description" id="resultDescription"></p>
+                    <div id="resultAnnouncement" class="sr-only" aria-live="polite"></div>
+                    
+                    <div class="result-details">
+                        <h3>Détails de votre profil</h3>
+                        <p id="resultDetails"></p>
+                    </div>
+
+                    <div id="thankYouBanner" style="display: none; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 20px; border-radius: 10px; margin-top: 20px; text-align: center;">
+                        <p style="font-size: 18px; font-weight: 600; margin: 0;">
+                            ✨ Haniel Djéblé vous remercie pour votre test ! ✨
+                        </p>
+                    </div>
+
+                    <div id="remainingAttemptsMsg" style="display: none; background: #f5f7ff; color: #334; padding: 16px; border-radius: 10px; margin-top: 12px; text-align: center; border: 1px solid #e1e6ff;">
+                        <p id="remainingAttemptsText" style="font-size: 15px; font-weight: 500; margin: 0;"></p>
+                    </div>
+
+                    <button class="btn" onclick="startNewTest()" style="margin-top: 20px;">Faire un nouveau test</button>
+                </div>
+            </div>
+        </main>
+    </body>
+</html>
